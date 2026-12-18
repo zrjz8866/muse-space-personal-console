@@ -1,0 +1,13 @@
+{
+  "description": "A personal command center space for tasks, schedule, news, quick links and Douyin creator workflow.",
+  "entry": "client/dist/index.html",
+  "name": "个人中控台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ge-ren-zhong-kong-tai",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
